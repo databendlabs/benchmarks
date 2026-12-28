@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snowflake SQL Compatibility Report</title>
+<style>
+/*BASE*/
+:root{--navy:#102b40;--blue:#165d96;--line:#dce5ec;--muted:#506779}
+body{background:#f4f7fa;color:#193247;font:15px/1.55 system-ui,sans-serif}
+.wrap{max-width:1200px}header{background:var(--navy);padding:30px 0 24px;margin:0}header .wrap{padding-bottom:0}
+header small{letter-spacing:.15em;color:#8ed4da;font-weight:700}h1{font-size:clamp(24px,3vw,35px)}.meta,.card .l{color:#bfceda}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:none;padding:0;color:var(--blue);font-weight:600}a{color:var(--blue);text-decoration:none}a:hover,button:hover{text-decoration:underline}
+.cards{grid-template-columns:repeat(3,1fr)}.card{text-align:left;color:white}.card span{display:block}.card .v{font-size:27px}.card:hover{background:#ffffff1a;text-decoration:none}
+nav.toc{margin:17px 0;gap:6px 18px}nav a{font-weight:600}.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0;position:sticky;top:0;background:#f4f7fa;z-index:2;border-bottom:1px solid var(--line);margin-bottom:14px}
+.filters input,.filters select{border-radius:6px;border:1px solid #c8d5e0;background:white;padding:7px 10px;min-width:0}.filters input{flex:1;min-width:150px}.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+section{scroll-margin-top:85px;padding:24px 26px}h2{font-size:21px}h3{font-size:16px;margin:0 0 8px}p{margin:7px 0}.lead{font-size:17px}.note{background:#eef6fc;padding:10px 16px;border-left:3px solid #3582b4;margin:12px 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.split>div{border-top:2px solid #268574;padding-top:12px}.split>div+div{border-color:#cf9223}ul{padding-left:20px;margin:0}li{margin:5px 0}
+.scroll{overflow:auto;margin-top:12px}table{font-variant-numeric:tabular-nums;min-width:820px}th,td{vertical-align:middle;text-align:right;padding:8px}th{background:#f1f5f8;color:#476074}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f3f8fc}.total{font-weight:700;background:#f1f5f8}.bar{width:100%;min-width:125px;gap:1px}.bar i{display:block}.c0{background:#148267}.c1{background:#df9f29}.c2{background:#c74b50}.c3{background:#7855bb}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:12px 0}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}.badge{padding:3px 8px;font-size:12px;border-radius:5px;color:white;display:inline-block;font-weight:600}.badge.c1{color:#704500;background:#ffe2a1}.muted,small{color:var(--muted);font-size:13px}.sectionhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.rates{color:#196c63;font-weight:600;font-size:14px}.guidance{color:#415d72}.cases{margin-top:16px}.cases summary{color:var(--blue);padding:8px 0}.compare td,.compare th{text-align:left;vertical-align:top;overflow-wrap:anywhere}.compare{table-layout:fixed}.compare th:nth-child(1){width:14%}.compare th:nth-child(2){width:15%}.compare th:nth-child(3){width:12%}.compare pre,pre{font-size:12.5px;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;background:#f1f5f8;padding:9px}.compare small{display:block;margin-top:5px}.compare td{padding:12px 8px}.back{float:right;font-size:13px}footer{padding:12px 0}.listhead{margin:12px 0}.listhead button{margin-left:auto}#empty{padding:18px;background:white}.extra td,.extra th{text-align:left}.extra td:first-child{width:28%}#appendix code{overflow-wrap:anywhere}.pager{display:flex;gap:14px;justify-content:flex-end;margin-top:10px}button:disabled{opacity:.4;cursor:default}
+@media(max-width:740px){.wrap{padding:0 12px}section{padding:15px;scroll-margin-top:15px}.cards{gap:6px}.card{padding:9px}.card .v{font-size:18px}.card .l{font-size:11px}.split{grid-template-columns:1fr}.toolbar{position:static}.filters input{flex-basis:100%}.toc{font-size:13px}}
+@media print{.toolbar,nav,.back,.filters,.pager{display:none}section{break-inside:avoid;padding:8px;border:0}.scroll{overflow:visible}table{min-width:0;font-size:10px}header,.card,.meta,.card .l{background:white;color:black}.wrap{padding:0}tr{break-inside:avoid}}
+</style></head>
+<body id="top"><header><div class="wrap"><small>SNOWFLAKE → DATABEND</small><h1>Snowflake SQL Compatibility Report</h1><div class="meta" id="meta"></div><div id="cards" class="cards"></div></div></header>
+<main class="wrap"><noscript>Open the Markdown report if JavaScript is disabled.</noscript>
+<nav class="toc" id="toc" aria-label="Report chapters"></nav>
+<div class="toolbar filters"><input id="search" type="search" placeholder="Search all case IDs, features and SQL" aria-label="Search all checks"><select id="status" aria-label="Global status"></select><button id="reset">Reset</button><span id="found" class="muted" aria-live="polite"></span><a href="#top">↑ Top</a></div>
+<section id="summary"><h2>Executive Summary</h2><div id="notes"></div><div id="legend" class="legend"></div><div id="overview"></div><div class="split" id="insights"></div></section>
+<div id="empty" hidden>No matching checks. Try another keyword or reset the filters.</div><div id="chapters"></div>
+<section id="extras"><h2>Additional Databend Capabilities</h2></section>
+<section id="method"><h2>Testing Methodology</h2></section><section id="appendix"><h2>Appendix · Scope and build</h2></section>
+<footer><a href="#top">↑ Back to summary</a></footer></main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+function add(parent,tag,text='',style=''){
+  const n=document.createElement(tag);n.textContent=text;n.className=style;parent.append(n);return n;
+}
+function link(id,label){add(el('toc'),'a',label).href='#'+id}
+function makeTable(parent,headers,style=''){
+  const table=add(add(parent,'div','','scroll'),'table','',style),head=table.createTHead().insertRow();
+  for(const h of headers)add(head,'th',h);
+  return table.createTBody();
+}
+const total=data.overview.at(-1),labels=['Native','Rewritten','Not supported','Setup errors'];
+const search=el('search'),globalStatus=el('status'),views=[];
+function options(select,counts){
+  select.add(new Option('All statuses ('+counts[0]+')',''));
+  labels.forEach((label,i)=>select.add(new Option(`${label} (${counts[i+1]})`,data.statuses[i])));
+}
+function badge(parent,status){add(parent,'span',status,'badge c'+data.statuses.indexOf(status))}
+function distribution(parent,values){
+  const bar=add(parent,'div','','bar');
+  values.forEach((v,i)=>{if(+v){const b=add(bar,'i','','c'+i);b.style.flex=v;b.title=labels[i]+': '+v}});
+}
+function stats(parent,rows,chapter){
+  const body=makeTable(parent,[chapter?'Group':'Area','Checks',...labels,'Distribution','Native rate','Migration rate']);
+  for(const [name,n,...v] of rows){
+    const tr=body.insertRow(),all=!chapter&&name==='Total';if(all)tr.className='total';
+    const area=chapter||data.chapters.find(c=>c.name===name),group=chapter?name:'';
+    const cell=tr.insertCell();
+    if(all)cell.textContent=name;
+    else if(chapter)add(cell,'button',name).onclick=()=>inspect(area,group,'');
+    else add(cell,'a',name).href='#'+area.id;
+    tr.insertCell().textContent=n;
+    v.slice(0,4).forEach((value,i)=>{
+      const td=tr.insertCell();if(!+value){td.textContent='–';return}
+      const button=add(td,'button',value);button.title=`${name} · ${labels[i]}`;
+      button.onclick=()=>inspect(area,group,data.statuses[i]);
+    });
+    distribution(tr.insertCell(),v.slice(0,4));tr.insertCell().textContent=v[4];tr.insertCell().textContent=v[5];
+  }
+}
+el('meta').textContent=data.meta;
+for(const [name,value,sub,status] of [
+ ['Migration rate',total[7],`${+total[2]+Number(total[3])} of ${total[1]} checks`, ''],
+ ['Native rate',total[6],`${total[2]} unchanged`,data.statuses[0]],
+ ['Pass with rewrite',total[3],`${total[4]} unsupported · ${total[5]} setup errors`,data.statuses[1]]]){
+  const button=add(el('cards'),'button','','card');add(button,'span',name,'l');add(button,'span',value,'v');add(button,'span',sub,'l');
+  button.onclick=()=>status?inspect(null,'',status):el('summary').scrollIntoView();
+}
+link('summary','Executive summary');
+data.notes.forEach((text,i)=>add(el('notes'),'p',text,i?'note':'lead'));
+labels.forEach((text,i)=>{const item=add(el('legend'),'span');add(item,'i','','c'+i);item.append(`${text} · ${total[i+2]}`)});
+stats(el('overview'),data.overview);
+for(const [title,lines] of [['Key Strengths',data.strengths],['Migration Considerations',data.risks]]){
+  if(!lines.length)continue;
+  const panel=add(el('insights'),'div');add(panel,'h3',title);const list=add(panel,'ul');lines.forEach(s=>add(list,'li',s));
+}
+const limit=25;
+function show(view,page=0){
+  const {rows,body,local,group,panel,summary,pager,section}=view;
+  const query=search.value.trim().toLowerCase();
+  const matches=rows.filter(r=>(!local.value||r[4]===local.value)&&(!group.value||r[2]===group.value)&&(!query||r.join(' ').toLowerCase().includes(query)));
+  section.hidden=Boolean((globalStatus.value||query)&&!matches.length&&local.value===globalStatus.value&&!group.value);
+  summary.textContent=`SQL comparison · ${matches.length} of ${rows.length} checks`;
+  body.replaceChildren();pager.replaceChildren();
+  if(!panel.open||section.hidden)return matches.length;
+  if(!matches.length)add(pager,'span','No matches in this group. Change the group or status.');
+  for(const [id,area,g,name,status,sf,db,note] of matches.slice(page*limit,(page+1)*limit)){
+    const row=body.insertRow();row.insertCell().textContent=g;
+    const feature=row.insertCell();add(feature,'strong',name);add(feature,'small',id);badge(row.insertCell(),status);
+    add(row.insertCell(),'pre',sf);const right=row.insertCell();
+    if(status===data.statuses[0])add(right,'span','No rewrite required.','muted');
+    else if(db){add(right,'small',status===data.statuses[1]?'Verified rewrite':'Proposed rewrite · not verified');add(right,'pre',db)}
+    if(note)add(right,'p',note,'muted');
+  }
+  if(matches.length>limit){
+    const prev=add(pager,'button','Previous');prev.disabled=!page;
+    add(pager,'span',`${page+1} / ${Math.ceil(matches.length/limit)}`);
+    const next=add(pager,'button','Next');next.disabled=(page+1)*limit>=matches.length;
+    for(const [button,step] of [[prev,-1],[next,1]])button.onclick=()=>{show(view,page+step);panel.scrollIntoView()};
+  }
+  return matches.length;
+}
+function inspect(chapter,group,status){
+  search.value='';globalStatus.value=chapter?'':status;applyFilters();
+  const target=views.find(v=>chapter?v.chapter===chapter:!v.section.hidden);
+  if(!target)return;
+  target.local.value=status;target.group.value=group;target.panel.open=true;show(target);target.panel.scrollIntoView();
+}
+function applyFilters(){
+  let count=0;
+  for(const v of views){
+    v.local.value=globalStatus.value;v.group.value='';v.panel.open=Boolean(search.value.trim()||globalStatus.value);
+    const matches=show(v);v.section.hidden=!matches;count+=matches;
+  }
+  el('found').textContent=`${count} / ${total[1]} checks`;
+  el('empty').hidden=count!==0;el('summary').hidden=Boolean(search.value.trim()||globalStatus.value);
+}
+options(globalStatus,total.slice(1));
+data.chapters.forEach((chapter,index)=>{
+  const number=String(index+1).padStart(2,'0');link(chapter.id,`${number} ${chapter.name}`);
+  const section=add(el('chapters'),'section');section.id=chapter.id;
+  const heading=add(section,'div','','sectionhead');add(heading,'h2',`${number}. ${chapter.name}`);
+  add(heading,'span',`Native ${chapter.totals[5]} · Migration ${chapter.totals[6]}`,'rates');
+  add(section,'p',chapter.text);add(section,'p',chapter.guidance,'guidance');stats(section,chapter.groups,chapter);
+  const panel=add(section,'details','','cases');panel.style.scrollMarginTop='85px';
+  const summary=add(panel,'summary'),filters=add(panel,'div','','filters listhead');
+  const group=add(filters,'select'),local=add(filters,'select');
+  group.setAttribute('aria-label',chapter.name+' group');local.setAttribute('aria-label',chapter.name+' status');
+  group.add(new Option('All groups',''));chapter.groups.forEach(([g,n])=>group.add(new Option(`${g} (${n})`,g)));
+  options(local,chapter.totals);
+  const body=makeTable(panel,['Group','Feature','Status','Snowflake SQL','Databend SQL / notes'],'compare');
+  const view={chapter,section,panel,summary,group,local,body,pager:add(panel,'div','','pager'),rows:data.records.filter(r=>r[1]===chapter.name)};
+  views.push(view);panel.ontoggle=group.onchange=local.onchange=()=>show(view);
+});
+search.oninput=globalStatus.onchange=applyFilters;
+el('reset').onclick=()=>{search.value=globalStatus.value='';applyFilters();el('summary').scrollIntoView()};
+el('toc').onclick=()=>{if(search.value||globalStatus.value){search.value=globalStatus.value='';applyFilters()}};
+applyFilters();
+if(data.extras.length){
+  link('extras','Additional capabilities');const extras=el('extras');
+  add(extras,'p',`${data.extras.filter(r=>r[1]==='Pass').length} of ${data.extras.length} passed. These checks do not affect the compatibility rates.`);
+  const body=makeTable(extras,['Capability','Result','Example SQL'],'extra');
+  for(const [label,result,sql] of data.extras){const row=body.insertRow();row.insertCell().textContent=label;row.insertCell().textContent=result;add(row.insertCell(),'pre',sql)}
+}else el('extras').hidden=true;
+link('method','Methodology');link('appendix','Appendix');
+add(el('method'),'p',data.method);add(el('appendix'),'p',data.appendix);add(el('appendix'),'code',data.version);
+</script></body></html>
