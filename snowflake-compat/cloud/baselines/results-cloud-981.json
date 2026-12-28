@@ -1,0 +1,3921 @@
+{
+ "version": "Databend Query v1.2.981-bb1359d261(rust-1.101.0-nightly-2026-12-27T22:07:56.761564704Z)",
+ "run_at": "2026-12-28 07:03:06 UTC",
+ "run_id": "v1.2.981-20261228-070306",
+ "target": "Databend Cloud",
+ "results": [
+  {
+   "id": "type.number_ps",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.number_bare",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.decimal",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.numeric",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.dec",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.int",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.integer",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.bigint",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.smallint",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.tinyint",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.byteint",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.int_range",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.float",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.float4",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.float8",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.double",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.double_precision",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.real",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.decfloat",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.varchar_n",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.varchar",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.string",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.text",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.char",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.character",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.nchar",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.nvarchar",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.nvarchar2",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.char_varying",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.binary",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.varbinary",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.boolean",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.date",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.datetime",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.time",
+   "area": "types",
+   "status": "unsupported"
+  },
+  {
+   "id": "type.timestamp",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.timestamp_p",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.timestamp_ntz",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.timestamp_ltz",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.timestamp_tz",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.timestamp_default_ntz",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.tz_sh_iso_z_timestamp",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.tz_sh_iso_z_datetime",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.tz_sh_iso_z_to_date",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.tz_sh_iso_offset",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.tz_sh_ltz",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.tz_sh_ntz_offset",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.interval",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.variant",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.object",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.array",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.array_typed",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.object_typed",
+   "area": "types",
+   "status": "rewrite"
+  },
+  {
+   "id": "type.map",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.geography",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "type.geometry",
+   "area": "types",
+   "status": "native"
+  },
+  {
+   "id": "sel.basic",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.limit_offset",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.fetch_first",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.offset_fetch",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.top",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.distinct",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.count_distinct_multi",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.no_from",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.values_table",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.values_column1",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.unquoted_upper",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.quoted_upper",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.null_order_default",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.nulls_first",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.lateral_alias",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.alias_in_where",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.identifier",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.session_var",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.three_part",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.explain",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.exclude",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.rename",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.replace",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.ilike_star",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.cte",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.recursive_cte",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.recursive_cte_hier",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.scalar_subquery",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.correlated",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.exists",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.in_subquery",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.all_subquery",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.any_subquery",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.inner_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.left_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.full_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.using_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.natural_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.cross_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.comma_join",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.lateral_subquery",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.oracle_outer",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.asof_join",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.group_by_all",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.group_by_position",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.group_by_alias",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.having",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.grouping_sets",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.rollup",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.cube",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.grouping_fn",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.qualify",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.qualify_alias",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.window_rank",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.frame_rows",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.frame_range",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.lag_lead",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.ignore_nulls",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.union",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.union_all",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.intersect",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.except",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.minus",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.union_by_name",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.pivot",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.pivot_any",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.pivot_subquery",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.unpivot",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.unpivot_nulls",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.flatten_lateral",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.flatten_table",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.flatten_outer",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.flatten_columns",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.flatten_recursive",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.variant_path",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.variant_bracket",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.cast_colon",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.try_cast",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.concat_op",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.is_distinct",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.ilike",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.like_any",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.rlike",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.between",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.case_when",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.interval_date",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.interval_ts",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.date_minus_int",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.date_minus_date",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.int_div",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.sample",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.tablesample",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.sample_rows",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.generator",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.connect_by",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.match_recognize",
+   "area": "select",
+   "status": "unsupported"
+  },
+  {
+   "id": "sel.result_scan",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "sel.at_timestamp",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.at_offset",
+   "area": "select",
+   "status": "native"
+  },
+  {
+   "id": "sel.before_statement",
+   "area": "select",
+   "status": "rewrite"
+  },
+  {
+   "id": "dml.insert_values",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_columns",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_select",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_cte",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_overwrite",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_default_kw",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_default_omit",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_variant",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_all",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_first",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_all_when",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.insert_not_null",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.update",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.update_multi",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.update_from",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.update_subquery",
+   "area": "dml",
+   "status": "rewrite"
+  },
+  {
+   "id": "dml.update_cte_from",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.delete",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.delete_all",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.delete_using",
+   "area": "dml",
+   "status": "rewrite"
+  },
+  {
+   "id": "dml.delete_subquery",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.delete_exists",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.truncate",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.truncate_if_exists",
+   "area": "dml",
+   "status": "rewrite"
+  },
+  {
+   "id": "dml.txn_commit",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.txn_rollback",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.txn_start",
+   "area": "dml",
+   "status": "rewrite"
+  },
+  {
+   "id": "dml.txn_multi_dml",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "dml.txn_read_own_writes",
+   "area": "dml",
+   "status": "native"
+  },
+  {
+   "id": "ddl.create_database",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.create_schema",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.use_database",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.use_schema",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.drop_database",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.undrop_database",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.clone_database",
+   "area": "ddl",
+   "status": "unsupported"
+  },
+  {
+   "id": "ddl.create_table",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.create_or_replace",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.create_if_not_exists",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.ctas",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.ctas_columns",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.create_like",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.clone_table",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.clone_at",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.transient",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.temporary",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.temp_keyword",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.column_default",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.default_function",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.not_null",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.column_comment",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.autoincrement",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.identity",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.primary_key",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.table_constraint",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.foreign_key",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.cluster_by",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.cluster_by_expr",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.data_retention",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.copy_grants",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.add_column",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.add_column_default",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.add_columns_multi",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.add_if_not_exists",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.drop_column",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.rename_column",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.alter_type",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.alter_type_short",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.drop_not_null",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.set_not_null",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.drop_default",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.column_comment_alter",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.rename_table",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.swap_with",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.alter_cluster_by",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.drop_clustering_key",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.set_comment",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.comment_on_table",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.comment_on_column",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.set_retention",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.change_tracking",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.drop_table",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.undrop_table",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.view",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.view_columns",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.view_comment",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.secure_view",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.alter_view_rename",
+   "area": "ddl",
+   "status": "unsupported"
+  },
+  {
+   "id": "ddl.materialized_view",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.dynamic_table",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.sequence",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.sequence_default",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.stream",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.stream_metadata",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.stream_standard_delete",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.stream_append_only",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.stream_consume",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.stream_has_data",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.sql_udf",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.sql_udf_dollar",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.sql_udtf",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.python_udf",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.js_udf",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.procedure",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.procedure_loop",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.anonymous_block",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.execute_immediate_sql",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.show_tables",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.show_tables_in",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.show_columns",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.describe_table",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.show_views",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.show_databases",
+   "area": "ddl",
+   "status": "native"
+  },
+  {
+   "id": "ddl.get_ddl",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.information_schema",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "ddl.information_schema_tables",
+   "area": "ddl",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.create",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.create_or_replace",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.create_if_not_exists",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.create_temporary",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.file_format_inline",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.file_format_name",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.stage_format_used",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.copy_options",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.encryption",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.directory",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.clone",
+   "area": "stage",
+   "status": "unsupported"
+  },
+  {
+   "id": "stage.ext_s3_credentials",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ext_storage_integration",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ext_s3_role",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ext_s3compat",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ext_azure",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ext_gcs",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ext_file_format",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.alter_file_format",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.alter_comment",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.alter_if_exists",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.alter_url",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.alter_rename",
+   "area": "stage",
+   "status": "unsupported"
+  },
+  {
+   "id": "stage.alter_refresh",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.drop",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.drop_if_exists",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.desc",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.describe",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.show",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.show_like",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.show_in",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.qualified_name",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.list",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.list_path",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.list_pattern",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.ls",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.list_query",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.remove",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.remove_pattern",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.rm",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.user_stage",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.table_stage",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.put",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.get",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.presigned_url",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.presign_expire",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.build_stage_file_url",
+   "area": "stage",
+   "status": "unsupported"
+  },
+  {
+   "id": "stage.build_scoped_file_url",
+   "area": "stage",
+   "status": "unsupported"
+  },
+  {
+   "id": "stage.get_stage_location",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.directory_table",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.query_count",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.query_pattern",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.query_positional",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.query_alias",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.query_join",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.query_metadata",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.query_last_modified",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.query_parquet",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.query_json",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.ctas_from_stage",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.infer_schema",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.using_template",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.grant_read_write",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.grant_usage",
+   "area": "stage",
+   "status": "rewrite"
+  },
+  {
+   "id": "stage.revoke",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "stage.show_grants_on",
+   "area": "stage",
+   "status": "native"
+  },
+  {
+   "id": "copy.csv",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.csv_quoted_type",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.skip_header_delim",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.enclosed_by",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.null_if",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.empty_field_as_null",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.trim_space",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.column_count_mismatch",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.date_format",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.encoding",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.compression",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.parse_header",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.named_format",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.stage_format",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.pattern",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.files",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.dedupe",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.force",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.purge",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.size_limit",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.on_error_continue",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.on_error_skip_file",
+   "area": "copy",
+   "status": "unsupported"
+  },
+  {
+   "id": "copy.on_error_abort",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.on_error_abort_explicit",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.validation_mode",
+   "area": "copy",
+   "status": "unsupported"
+  },
+  {
+   "id": "copy.return_failed_only",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.transform",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.transform_expr",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.metadata_filename",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.parquet_match",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.parquet_path",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.parquet_variant",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.json_variant",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.json_match",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.json_path",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.unload_table",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_query",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_header",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_parquet",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_json",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.unload_single",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.unload_max_size",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_overwrite",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.unload_partition",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_gzip",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_detailed",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.unload_query_id",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.show_file_formats",
+   "area": "copy",
+   "status": "native"
+  },
+  {
+   "id": "copy.copy_history",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.load_history",
+   "area": "copy",
+   "status": "rewrite"
+  },
+  {
+   "id": "copy.pipe",
+   "area": "copy",
+   "status": "unsupported"
+  },
+  {
+   "id": "task.schedule_minute",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.schedule_cron",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.if_not_exists",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.comment",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.suspend_after_failures",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.session_param",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.timeout",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.allow_overlap",
+   "area": "task",
+   "status": "unsupported"
+  },
+  {
+   "id": "task.serverless",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.script_body",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.call_proc",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.after",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.when_stream",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.add_after",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.remove_after",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.finalize",
+   "area": "task",
+   "status": "unsupported"
+  },
+  {
+   "id": "task.resume_suspend",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.set_schedule",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.set_warehouse",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.set_comment",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.modify_as",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.modify_when",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.execute",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.show",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.desc",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.drop",
+   "area": "task",
+   "status": "native"
+  },
+  {
+   "id": "task.history",
+   "area": "task",
+   "status": "rewrite"
+  },
+  {
+   "id": "task.dependents",
+   "area": "task",
+   "status": "unsupported"
+  },
+  {
+   "id": "merge.upsert",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.output_counts",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.update_only",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.insert_only",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.insert_no_cols",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.alias_as",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.no_alias",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.delete",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.multi_matched",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.not_matched_cond",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.multi_not_matched",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.update_delete_insert",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.complex_on",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.update_expr",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.insert_partial_cols",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.src_subquery",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.src_cte",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.src_literal",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.src_join",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.src_agg",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.nondeterministic",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.all_by_name",
+   "area": "merge",
+   "status": "rewrite"
+  },
+  {
+   "id": "merge.in_txn",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "merge.variant_src",
+   "area": "merge",
+   "status": "native"
+  },
+  {
+   "id": "share.create",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.create_or_replace",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.create_if_not_exists",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.create_comment",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.alter_comment",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.alter_if_exists",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.unset_comment",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.drop",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.drop_if_exists",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.show",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.show_like",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.desc",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.describe",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.grant_database",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.grant_schema",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.grant_table",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.grant_table_with_conn",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.grant_all_tables",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.grant_secure_view",
+   "area": "share",
+   "status": "unsupported"
+  },
+  {
+   "id": "share.grant_reference_usage",
+   "area": "share",
+   "status": "unsupported"
+  },
+  {
+   "id": "share.grant_database_role",
+   "area": "share",
+   "status": "unsupported"
+  },
+  {
+   "id": "share.revoke_table",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.revoke_database",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.show_grants_to_share",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.show_grants_of_share",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.add_accounts_org",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.add_accounts",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.add_accounts_no_conn",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.remove_accounts",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.set_accounts",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.share_restrictions",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.account_id",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.desc_inbound",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.create_db_from_share",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.show_tables_shared",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.shared_read_only",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.imported_privileges",
+   "area": "share",
+   "status": "rewrite"
+  },
+  {
+   "id": "share.stream_on_shared",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "share.drop_shared_db",
+   "area": "share",
+   "status": "native"
+  },
+  {
+   "id": "vb.vector_float",
+   "area": "vector_bitmap",
+   "status": "native"
+  },
+  {
+   "id": "vb.vector_int",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.vector_cast",
+   "area": "vector_bitmap",
+   "status": "native"
+  },
+  {
+   "id": "vb.cosine_similarity",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.l2_distance",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.l1_distance",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.inner_product",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.topk",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.topk_l2",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.vector_avg",
+   "area": "vector_bitmap",
+   "status": "unsupported"
+  },
+  {
+   "id": "vb.bucket_number",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.bit_position",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.construct_count",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.distinct_by_bucket",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.or_agg_rollup",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.per_group_count",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "vb.binary_column",
+   "area": "vector_bitmap",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.concat",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.concat_null",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.concat_ws",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.length",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.len",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.lower",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.upper",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.initcap",
+   "area": "functions",
+   "status": "unsupported"
+  },
+  {
+   "id": "fn.trim",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ltrim",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.rtrim",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.substr",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.substring",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.substr_neg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.left",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.right",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.replace",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.split",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.split_part",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.strtok",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.strtok_to_array",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.position",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.position_in",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.charindex",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.contains",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.startswith",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.endswith",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.lpad",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.rpad",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.repeat",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.reverse",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.translate",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.insert",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ascii",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.chr",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.unicode",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.space",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.regexp_like",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.regexp_substr",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.regexp_replace",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.regexp_count",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.regexp_instr",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.regexp_substr_all",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.editdistance",
+   "area": "functions",
+   "status": "unsupported"
+  },
+  {
+   "id": "fn.soundex",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.md5",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sha1",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sha2",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.base64_encode",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.base64_decode_string",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.hex_encode",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.uuid_string",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.listagg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.listagg_distinct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.collate",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.current_date",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.current_timestamp",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sysdate",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.getdate",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_date",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_date_fmt",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_timestamp",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_timestamp_fmt",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_timestamp_epoch",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_timestamp_ntz",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.to_timestamp_ltz",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_timestamp_tz",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_char_date",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_varchar_ts",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.date_trunc",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.date_trunc_hour",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.trunc_date",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.dateadd",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.dateadd_month_end",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.dateadd_quoted_unit",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.datediff",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.datediff_month",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.datediff_year",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.timestampadd",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.timestampdiff",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.date_part",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.extract",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.epoch_second",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.year",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.month",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.day",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.dayofweek",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.dayofyear",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.week",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.weekiso",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.quarter",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.hour",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.minute",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.second",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.last_day",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.add_months",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.months_between",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.next_day",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.previous_day",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.dayname",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.monthname",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.date_from_parts",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.timestamp_from_parts",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.convert_timezone",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.time_slice",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_to_date",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_to_timestamp",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_time",
+   "area": "functions",
+   "status": "unsupported"
+  },
+  {
+   "id": "fn.cast",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_number",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_decimal_round",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_numeric",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_double",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_boolean",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.to_boolean_true",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_varchar",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_char_num",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_to_number",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_to_decimal",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_to_double",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_to_boolean",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_variant",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_json",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.to_array",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.to_binary",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.iff",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.nvl",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.nvl2",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ifnull",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.coalesce",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.nullif",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.zeroifnull",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.nullifzero",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.decode",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.decode_null",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.greatest",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.greatest_null",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.least",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.equal_null",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.div0",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.div0null",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.booland",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.abs",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.round",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.round_neg_half",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.round_scale",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.round_neg_scale",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.trunc",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.truncate",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ceil",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.floor",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.mod",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.mod_op",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.power",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.pow",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sqrt",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.cbrt",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.square",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.exp",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ln",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.log",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sign",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.pi",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.degrees",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.radians",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.factorial",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.random",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.uniform",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.width_bucket",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.bitand",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.bitor",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.bitxor",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.hash",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.count",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.count_distinct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.count_if",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sum",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.avg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.min",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.max",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.median",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.mode",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.any_value",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_agg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_agg_distinct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_agg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.stddev",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.stddev_pop",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.stddev_samp",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.variance",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.var_pop",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.var_samp",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.covar_pop",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.covar_samp",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.corr",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.regr_slope",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.percentile_cont",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.percentile_disc",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.approx_count_distinct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.approx_percentile",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.hll",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.max_by",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.min_by",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.booland_agg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.boolor_agg",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.bitand_agg",
+   "area": "functions",
+   "status": "unsupported"
+  },
+  {
+   "id": "fn.bitor_agg",
+   "area": "functions",
+   "status": "unsupported"
+  },
+  {
+   "id": "fn.sum_distinct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.kurtosis",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.skew",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.row_number",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.rank",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.dense_rank",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ntile",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.percent_rank",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.cume_dist",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.lag",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.lead",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.first_value",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.last_value",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.nth_value",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.sum_over",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.avg_over",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.count_over",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.running_sum",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.ratio_to_report",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.conditional_true_event",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.parse_json",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.try_parse_json",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.check_json",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_construct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_construct_keep_null",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_construct_star",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.object_insert",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_delete",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_pick",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.object_keys",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_construct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_size",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_contains",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.array_append",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_prepend",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.array_cat",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_compact",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_distinct",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_slice",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_to_string",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.array_position",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.array_flatten",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_intersection",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_except",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.arrays_overlap",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_sort",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_generate_range",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.array_max",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.get",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.get_path",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.json_extract_path_text",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.typeof",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.is_array",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.is_object",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.as_varchar",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.strip_null_value",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.transform",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.filter",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.current_user",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.current_role",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.current_database",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.current_schema",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.current_warehouse",
+   "area": "functions",
+   "status": "unsupported"
+  },
+  {
+   "id": "fn.current_version",
+   "area": "functions",
+   "status": "native"
+  },
+  {
+   "id": "fn.current_account",
+   "area": "functions",
+   "status": "rewrite"
+  },
+  {
+   "id": "fn.last_query_id",
+   "area": "functions",
+   "status": "native"
+  }
+ ],
+ "extras": [
+  {
+   "id": "extra.unsigned",
+   "passed": true
+  },
+  {
+   "id": "extra.decimal76",
+   "passed": true
+  },
+  {
+   "id": "extra.interval_col",
+   "passed": true
+  },
+  {
+   "id": "extra.snapshot_query",
+   "passed": true
+  },
+  {
+   "id": "extra.flashback",
+   "passed": true
+  },
+  {
+   "id": "extra.replace_into",
+   "passed": true
+  },
+  {
+   "id": "extra.inverted_index",
+   "passed": true
+  },
+  {
+   "id": "extra.ngram_index",
+   "passed": true
+  },
+  {
+   "id": "extra.vector_index",
+   "passed": true
+  },
+  {
+   "id": "extra.https_file",
+   "passed": true
+  },
+  {
+   "id": "extra.task_seconds",
+   "passed": true
+  },
+  {
+   "id": "extra.agg_if",
+   "passed": true
+  },
+  {
+   "id": "extra.agg_state",
+   "passed": true
+  },
+  {
+   "id": "extra.bitmap_retention",
+   "passed": true
+  }
+ ],
+ "cleanup_summary": {
+  "affected_cases": 52,
+  "drop_pipe_warnings": 64,
+  "drop_dynamic_table_warnings": 2
+ }
+}

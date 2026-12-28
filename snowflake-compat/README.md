@@ -4,6 +4,14 @@ Run Snowflake SQL against Databend Cloud or a self-hosted Databend instance. The
 
 You need Bash, Python 3, and a Databend DSN. No AI agent, saved Cloud profile, or separate API key is required.
 
+## Published results
+
+[Databend Cloud v1.2.981 · English report](results/v1.2.981-20261228-070306/compat-report.md) · [Interactive HTML (download and open locally)](results/v1.2.981-20261228-070306/compat-report.html) · [Case results (CSV)](results/v1.2.981-20261228-070306/features.csv) · [Status baseline (JSON)](cloud/baselines/results-cloud-981.json)
+
+On build `v1.2.981-bb1359d261`, 536 of 770 checks passed unchanged and 210 passed with a rewrite (**746/770, 96.88%**). The other 24 did not pass. There were no setup errors. All 14 additional checks passed separately.
+
+Cleanup issued 66 warnings across 52 cases: 64 for `DROP PIPE` and 2 for `DROP DYNAMIC TABLE`. These are not part of the compatibility score. The published files omit environment identifiers and raw server diagnostics.
+
 ## Quick start
 
 > **Use a dedicated test tenant or instance.** The main and additional suites each create a private `sf_compat_<random>` database and drop it on exit. Tests also create tasks, stages, shares, and other objects. Do not run two suites against the same tenant at once. Cloud usage may incur charges.
