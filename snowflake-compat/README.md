@@ -14,20 +14,32 @@ From the `snowflake-compat` directory, install the driver once:
 python3 -m pip install -r requirements.txt
 ```
 
-For a local instance with passwordless access:
+### Databend Cloud
+
+Copy the full DSN from the Databend Cloud console. The example below shows the format. Use your own SQL gateway hostname, credentials, database, and warehouse, and keep the TLS settings from the console.
 
 ```bash
-./run.sh --dsn 'databend://root:@127.0.0.1:8000/default?sslmode=disable'
+./run.sh --dsn 'databend://<user>:<password>@<sql-gateway-host>:443/default?warehouse=<warehouse>'
 ```
 
-For Databend Cloud, copy the complete DSN from the console into `~/.config/databend.dsn`. Use one line without quotes or `export`. Keep the warehouse and TLS parameters. Then run:
+To keep credentials out of shell history, save the DSN in `~/.config/databend.dsn` as a single line without quotes or `export`. Then run:
 
 ```bash
 chmod 600 ~/.config/databend.dsn
 ./run.sh --dsn-file ~/.config/databend.dsn
 ```
 
-If your environment already provides `DATABEND_DSN`, run **`./run.sh`** with no arguments. Prefer a private file or an injected environment variable over a command-line password.
+If your environment already provides `DATABEND_DSN`, run **`./run.sh`** with no arguments.
+
+### Self-hosted Databend
+
+For a local instance with passwordless access and TLS disabled:
+
+```bash
+./run.sh --dsn 'databend://root:@127.0.0.1:8000/default?sslmode=disable'
+```
+
+### View the report
 
 The `Output:` line identifies the run directory, for example `reports/v1.2.979-20261228-140151/`. The run ID combines the release from `SELECT version()` with the UTC start time (`YYYYMMDD-HHMMSS`). The full build string remains in `results.json`. An explicit `--output` path is used as supplied. When the command finishes, open **`compat-report.html`** in that directory.
 
